@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Bosiljevac;Sasha;Alexander;;
+FN:Sasha Alexander Bosiljevac
+NICKNAME:Sasha Bosiljevac
+URL:https://sashabosiljevac.pages.dev/
+item1.URL:https://sashabosiljevac.netlify.app/
+item1.X-ABLabel:Résumé
+item2.URL:https://sashabosiljevac.vercel.app/
+item2.X-ABLabel:Links
+PHOTO;VALUE=URI:https://sasha-bosiljevac.pages.dev/brand/sasha-alexander-bosiljevac-profile-picture.png
+END:VCARD

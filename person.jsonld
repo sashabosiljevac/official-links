@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sashabosiljevac.pages.dev/#person",
+  "name": "Sasha Alexander Bosiljevac",
+  "givenName": "Sasha",
+  "additionalName": "Alexander",
+  "familyName": "Bosiljevac",
+  "alternateName": [
+    "Sasha Bosiljevac",
+    "Sasha A. Bosiljevac",
+    "S. A. Bosiljevac",
+    "Saša Bosiljevac"
+  ],
+  "url": "https://sashabosiljevac.pages.dev/",
+  "sameAs": [
+    "https://sashabosiljevac.netlify.app/",
+    "https://sashabosiljevac.vercel.app/",
+    "https://sasha-bosiljevac.pages.dev/",
+    "https://github.com/sashabosiljevac",
+    "https://x.com/sashabosiljevac",
+    "https://www.instagram.com/sashabosiljevac/",
+    "https://www.youtube.com/@sashabosiljevac",
+    "https://www.threads.com/@sashabosiljevac",
+    "https://sashabosiljevac.substack.com/",
+    "https://telegra.ph/Sasha-Alexander-Bosiljevac-12-07",
+    "https://telegra.ph/Sasha-Bosiljevac-12-07",
+    "https://github.com/sashabosiljevac"
+  ]
+}
