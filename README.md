@@ -23,6 +23,7 @@ The official websites and profiles of Sasha Alexander Bosiljevac (also written S
 | Threads | [www.threads.com/@sashabosiljevac](https://www.threads.com/@sashabosiljevac) |
 | Bluesky | [bsky.app/profile/sashabosiljevac.pages.dev](https://bsky.app/profile/sashabosiljevac.pages.dev) |
 | Substack | [sashabosiljevac.substack.com](https://sashabosiljevac.substack.com/) |
+| DEV | [dev.to/sashabosiljevac](https://dev.to/sashabosiljevac) |
 | Telegraph | [telegra.ph/Sasha-Alexander-Bosiljevac-12-07](https://telegra.ph/Sasha-Alexander-Bosiljevac-12-07) |
 | Telegraph: official list | [telegra.ph/Sasha-Bosiljevac-12-07](https://telegra.ph/Sasha-Bosiljevac-12-07) |
 | GitHub | [github.com/sashabosiljevac](https://github.com/sashabosiljevac) |
