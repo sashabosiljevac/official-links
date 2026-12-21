@@ -1,7 +1,7 @@
 # Sasha Alexander Bosiljevac: official links
 
 The official websites and profiles of Sasha Alexander Bosiljevac (also written Sasha Bosiljevac), in one place and in machine-readable form.
-**If an account or page isn't listed here or on [sashabosiljevac.pages.dev](https://sashabosiljevac.pages.dev/profiles/), it isn't official.**
+The same list is on the [profiles page](https://sashabosiljevac.pages.dev/profiles/) of the personal website.
 
 ## Websites
 
